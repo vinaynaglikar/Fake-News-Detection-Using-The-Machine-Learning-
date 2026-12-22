@@ -1,4 +1,11 @@
 package com.fake_news_detection.model;
 
-public record NewsPrediction(String label, double confidence, String text) {
+import java.util.Map;
+
+public record NewsPrediction(
+        String label,
+        double confidence,
+        String text,
+        Map<String, Double> classProbabilities
+) {
 }

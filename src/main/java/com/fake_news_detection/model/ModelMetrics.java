@@ -5,6 +5,8 @@ public record ModelMetrics(
         double precision,
         double recall,
         double f1Score,
+        int folds,
+        int totalInstances,
         String summary
 ) {
 }

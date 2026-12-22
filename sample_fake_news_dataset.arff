@@ -1,0 +1,46 @@
+@relation fake_news
+
+@attribute text string
+@attribute class {fake,real}
+
+@data
+"Breaking news: scientists confirm that the moon is made of cheese and will be harvested next week.",fake
+"Secret miracle cure reportedly works instantly for every known disease without any clinical trials or medical supervision.",fake
+"Celebrity claims drinking magnetized lemon water makes people completely invisible to security cameras.",fake
+"Shocking leaked memo reveals city streetlamps are secretly reading citizens thoughts overnight.",fake
+"Doctors furious after retired baker discovers one simple household spice that reverses aging by thirty years overnight.",fake
+"Exclusive report: underground lizard council votes to replace all public buses with teleportation tubes by Friday.",fake
+"Viral post claims charging your smartphone inside a microwave doubles battery capacity permanently.",fake
+"Unverified blog alleges all ocean tides stopped for four hours yesterday while satellites were turned off.",fake
+"Anonymous insider insists eating raw onion peels cures broken bones in under twenty minutes.",fake
+"Breaking alert: national postal service announces plans to deliver letters using trained giant pigeons next month.",fake
+"Sensational rumor claims new smartphone software update turns standard screens into X-ray scanners.",fake
+"Clickbait article warns coffee beans will become illegal worldwide starting Monday morning without exception.",fake
+"Conspiracy video asserts gravity will pause for twelve seconds this Sunday due to planetary alignment.",fake
+"Fake press release claims major airline will give lifetime free first-class flights to anyone sharing a social post.",fake
+"Miracle wristband advertised online allegedly blocks all viruses using ancient volcanic crystals.",fake
+"Tabloid claims ancient pyramid discovered beneath downtown subway station powers the entire city grid.",fake
+"Hoax bulletin warns tap water contains microscopic tracking chips activated by television commercials.",fake
+"Unfounded claim suggests sleeping with a silver spoon under your pillow triples memory recall instantly.",fake
+"Viral chain message says banks will erase all mortgage debt tonight if customers forward a secret code.",fake
+"Dubious website reports astronomers spotted a giant neon sign floating behind Saturn.",fake
+"Government publishes the official annual economic report with verified inflation and employment statistics.",real
+"Local university announces a new computer science research program and publishes admission details on its official website.",real
+"Meteorological department releases a weather advisory warning residents of heavy rainfall and coastal winds this weekend.",real
+"Central bank holds benchmark interest rates steady following its quarterly monetary policy meeting.",real
+"Public health agency releases updated seasonal vaccination guidelines based on peer-reviewed clinical studies.",real
+"City transit authority completes scheduled rail maintenance and restores normal weekday commuter train schedules.",real
+"National space agency confirms the weather satellite launched successfully into polar orbit from the coastal spaceport.",real
+"Ministry of education publishes annual literacy survey results showing steady gains in secondary school enrollment.",real
+"Regional hospital opens a new outpatient cardiology clinic funded through the municipal healthcare budget.",real
+"Agricultural department reports higher wheat yields this harvest season following favorable spring rainfall.",real
+"Energy regulator approves construction of a new solar power plant expected to supply electricity to forty thousand homes.",real
+"Supreme court issues a written ruling clarifying consumer data privacy protections for online financial services.",real
+"Municipal water utility completes routine pipeline inspections and confirms drinking water meets safety standards.",real
+"International trade commission releases quarterly export figures highlighting growth in renewable energy equipment.",real
+"University researchers publish findings in a medical journal detailing improved screening methods for early diabetes detection.",real
+"Port authority reports steady container cargo volume during the third quarter despite global shipping delays.",real
+"Environmental protection agency updates air quality monitoring stations across five metropolitan districts.",real
+"Telecommunications regulator introduces stricter rules against automated spam calls and spoofed caller numbers.",real
+"Parliamentary budget committee schedules public hearings to review proposed infrastructure spending for next fiscal year.",real
+"State forestry service deploys additional firefighting crews and observation aircraft ahead of the dry summer season.",real
